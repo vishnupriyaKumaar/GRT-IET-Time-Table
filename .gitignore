@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets - never commit these
+.env
+.env.*
+!.env.example
+backend/.env
+backend/serviceAccountKey.json
+serviceAccountKey.json
+firebase-env.txt
+
+# Vercel
+.vercel/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

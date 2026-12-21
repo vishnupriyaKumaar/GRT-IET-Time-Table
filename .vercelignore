@@ -1,0 +1,9 @@
+# Never upload secrets or local-only files when deploying with the Vercel CLI.
+.env
+.env.*
+backend/.env
+backend/serviceAccountKey.json
+serviceAccountKey.json
+node_modules
+dist
+*.log

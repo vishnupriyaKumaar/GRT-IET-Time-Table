@@ -1,0 +1,36 @@
+{
+  "name": "timetable-generator-vercel",
+  "version": "3.1.0",
+  "private": true,
+  "description": "GRT-OTC Timetable Generator - one Vercel deployment (React frontend + Express API as a single project), backed by Firebase Firestore.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"node backend/server.js\" \"vite --config frontend/vite.config.mjs\"",
+    "build": "vite build --config frontend/vite.config.mjs",
+    "start": "node backend/server.js",
+    "firebase-env": "node scripts/firebase-env.js",
+    "setup": "npm install && npm run build",
+    "deploy": "npx vercel@latest --prod"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "compression": "^1.8.1",
+    "docx": "^8.5.0",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "pdfkit": "^0.15.2",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.1"
+  }
+}
