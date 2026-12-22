@@ -61,6 +61,18 @@ export default function WeekStructure({ config, setConfig }) {
             </div>
           )}
         </div>
+                <div className="field span2">
+          <div className="checkline">
+            <input type="checkbox" id="break2On" checked={!!config.break2On} onChange={e => update({ break2On: e.target.checked })} />
+            <label htmlFor="break2On">Break after lunch</label>
+          </div>
+          {config.break2On && (
+            <div className="subgrid">
+              <div><label>After period #</label><input type="number" min="1" value={config.break2After ?? 6} onChange={e => update({ break2After: Number(e.target.value) || 1 })} /></div>
+              <div><label>Duration (min)</label><input type="number" min="5" value={config.break2Len ?? 15} onChange={e => update({ break2Len: Number(e.target.value) || 5 })} /></div>
+            </div>
+          )}
+        </div>
 
         <div className="field span2">
           <div className="checkline">

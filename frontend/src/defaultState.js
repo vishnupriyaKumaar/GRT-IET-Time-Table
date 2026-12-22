@@ -40,6 +40,7 @@ export function defaultConfig() {
     maxPerDay: 1,
     recessOn: true, recessAfter: 2, recessLen: 15,
     lunchOn: true, lunchAfter: 4, lunchLen: 40,
+        break2On: true, break2After: 6, break2Len: 15,
     reserveSatActivities: true,
     satLabels: ['Sports Period', 'Club Activity', 'Counsellor Period', 'Library Period'],
     // Branding: lets the user replace the header/export logo from the

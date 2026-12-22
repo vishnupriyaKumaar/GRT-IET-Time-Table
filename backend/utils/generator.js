@@ -49,6 +49,12 @@ function buildSchedule(config) {
       cols.push({ type: 'break', label: 'Lunch', time: `${cursor}\u2013${lEnd}` });
       cursor = lEnd;
     }
+        // Second break, after lunch (optional - only added when switched on).
+    if (config.break2On && p === config.break2After) {
+      const b2End = addMinutes(cursor, config.break2Len);
+      cols.push({ type: 'break', label: 'Break', time: `${cursor}\u2013${b2End}` });
+      cursor = b2End;
+    }
   }
   return cols;
 }
